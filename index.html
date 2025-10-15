@@ -131,10 +131,19 @@
     </footer>
 
     <script>
-        // JS simples para o menu responsivo
-        document.querySelector('.menu-toggle').addEventListener('click', function() {
-            document.querySelector('.nav-list').classList.toggle('active');
-        });
+       const menuToggle = document.querySelector('.menu-toggle');
+    const navList = document.querySelector('.nav-list');
+    
+    // Adiciona o 'event listener' para o clique
+    menuToggle.addEventListener('click', () => {
+        // Alterna a classe 'active' no nav-list (a lista de links)
+        navList.classList.toggle('active');
+        
+        // Opcional: Alterna uma classe no botão para mudar o ícone (hambúrguer para 'X')
+        menuToggle.classList.toggle('active'); 
+    });
+
     </script>
 </body>
+
 </html>
